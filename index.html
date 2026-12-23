@@ -128,6 +128,9 @@ h3{margin:34px 0 12px; font-size:15px; font-weight:700; letter-spacing:.01em}
 }
 .open:hover{text-decoration:underline}
 .checks{font-size:11.5px; color:var(--muted)}
+.refs-fold > summary{cursor:pointer; font-size:14px; font-weight:700; color:var(--accent); padding:10px 0}
+.refs-fold > summary:hover{text-decoration:underline}
+.refs-fold[open] > summary{margin-bottom:6px}
 .card .also{margin:10px 0 0; font-size:12.5px; color:var(--muted)}
 .card .also a{color:var(--accent); font-weight:600; text-decoration:none}
 .card .also a:hover{text-decoration:underline}
@@ -348,6 +351,8 @@ footer .series{margin-top:18px; padding-top:18px; border-top:1px solid var(--rul
     <p class="lede">본문에 인쇄된 외부 링크를 쪽수 순으로 모았습니다. 원본이 사라진 항목은 대체 경로를 함께 적어 둡니다. 책은 그대로 두고 이 목록을 고쳐 나갑니다.</p>
     <div class="callout"><strong>QR 코드로만 실린 자료도 여기 있습니다</strong> — 123쪽 강화학습 영상 넷은 책에 주소가 글자로 적혀 있지 않습니다. QR을 찍기 어려운 상황이라면 이 목록에서 주소를 확인하세요.</div>
 
+    <details class="refs-fold">
+    <summary>본문에 인쇄된 외부 링크 보기 (123쪽 QR 영상 주소 포함)</summary>
     <div id="refs-body"><!-- data/links.json 이 있으면 이 내용을 그 결과로 대체한다.
          아래 정적 목록은 스크립트가 동작하지 않는 환경의 대체 표시다. -->
     <h3>우선 확인 대상</h3>
@@ -419,6 +424,7 @@ footer .series{margin-top:18px; padding-top:18px; border-top:1px solid var(--rul
       <li class="todo"><span class="pg">— </span><span class="desc">한국과학창의재단 교과서<em>—</em></span><span class="badge b-todo">원문 대조</span></li>
     </ul>
     </div>
+    </details>
   </div>
 </section>
 
